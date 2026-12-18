@@ -1,0 +1,11 @@
+.env
+dbt/target/
+dbt/dbt_packages/
+dbt/logs/
+
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.idea/
